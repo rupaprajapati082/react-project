@@ -1,8 +1,8 @@
 import React from "react";
 
 const Cards = () => {
-  return (
-    <div className="min-h-screen bg-gray-200 flex items-center justify-center gap-12 p-10">
+  return (<>
+    <div className="min-h-screen w-50% bg-purple-300 flex items-center justify-center gap-12 p-8">
 
        <div
         className="w-[320px] h-120 rounded-[30px] shadow-xl p-5 flex flex-col justify-between text-black bg-cover bg-center"
@@ -14,7 +14,7 @@ const Cards = () => {
 
         <div>
           {/* Badge */}
-          <div className="flex items-center gap-2 bg-white/80 backdrop-blur px-3 py-1 rounded-full w-fit text-sm">
+          <div className="items-center gap-2 bg-white/80 backdrop-blur px-3 py-1 rounded-full w-fit text-sm">
             <span className="w-2 h-2 bg-lime-400 rounded-full"></span>
             New-Instagram Reels Creator
           </div>
@@ -74,6 +74,7 @@ transition duration-300 hover:scale-105">
               3.5B+ creations.
             </p>
           </div>
+    
         </div>
 
         {/* Button */}
@@ -82,9 +83,91 @@ shadow-[0_0_25px_white,0_0_40px_white,0_10px_30px_rgba(255,255,255,0.9)]
 transition duration-300 hover:scale-105">
   Generate Image
 </button>
+
+
       </div>
 
-    </div>
+    </div><div className="">
+
+             <div className="flex flex-row md:flex-row gap-8 justify-center">
+
+        {/* Gift Card */}
+        <div className="w-72 bg-yellow-200 py-4 px-2 border border-blue-500 rounded-xl shadow-lg hover:scale-105 transition duration-300">
+
+          <img
+            className="rounded-lg mb-4 h-40 w-full object-cover"
+            src="https://images.unsplash.com/photo-1513885535751-8b9238bd345a"
+            alt="Gift"
+          />
+
+          <h2 className="text-xl font-semibold text-purple-600 mb-2">
+            Gift Card
+          </h2>
+
+          <p className="text-gray-600 text-sm mb-3">
+            Surprise someone special with this amazing gift card.
+          </p>
+
+          <button className="bg-purple-500 text-white px-4 py-2 rounded-lg hover:bg-purple-700 transition">
+            Buy Now
+          </button>
+
+        </div>
+
+        {/* God Mahadev Card */}
+        <div className="w-72 bg-white p-4 border border-gray-300 rounded-xl shadow-lg hover:scale-105 transition duration-300 relative">
+
+          <img
+            className="rounded-lg mb-4 h-40 w-full object-cover"
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSmELDQ9YPuyvFAYMxgEHEANBRFDbeSZyceA&s"
+            alt="Mahadev"
+          />
+
+          <span className="absolute top-2 right-2 bg-orange-500 text-white text-xs px-2 py-1 rounded">
+            Divine
+          </span>
+
+          <h2 className="text-xl font-bold text-blue-600 mb-2">
+            Lord Mahadev
+          </h2>
+
+          <p className="text-gray-600 text-sm mb-3">
+            Har Har Mahadev 🙏 Spiritual inspiration card.
+          </p>
+
+          <button className="bg-blue-500 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">
+            View
+          </button>
+
+        </div>
+
+        {/* Book Card */}
+        <div className="w-72 bg-white p-4 border border-gray-300 rounded-xl shadow-lg hover:scale-105 transition duration-300">
+
+          <img
+            className="rounded-lg mb-4 h-40 w-full object-cover"
+            src="https://images.unsplash.com/photo-1512820790803-83ca734da794"
+            alt="Book"
+          />
+
+          <h2 className="text-xl font-semibold text-green-600 mb-2">
+            Book Collection
+          </h2>
+
+          <p className="text-gray-600 text-sm mb-3">
+            Discover amazing books and expand your knowledge.
+          </p>
+
+          <button className="bg-green-500 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition">
+            Read More
+          </button>
+
+        </div>
+
+      </div>
+</div>
+    
+    </>
   );
 };
 
